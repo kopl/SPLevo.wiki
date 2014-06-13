@@ -1,0 +1,126 @@
+[[Category:SPLevo]]
+[[File:splevo-logo.png|right|200px]]
+
+== Overview ==
+
+The SPLevo (Software Product Line evolution) research approach develops concepts and tools to transform customized product copies into a common [http://en.wikipedia.org/wiki/Software_product_line software product line] (SPL).
+
+The fundamental concept of the SPLevo project is to analyze the differences between customized product copies, detect relevant and related differences, derive favored variable product features and recommend refactorings of the implementations to a common product line.
+
+[[File:splevo-approach-overview.png|600px|thumb|none|SPLevo Approach Overview]]
+
+As shown in the approach overview diagram, the SPLevo project aims to support a round-trip support for transfering the customized product copies into a common product line.
+
+=== Core features of the approach ===
+* Taking individual SPL requirements into account (SPL Profile)
+* Analyzing related and relevant differences in customized product copies
+* Semi-automatic process for variation point design
+* Explicitly distinguish implementation, variation point design and feature models
+* Facilitating reverse-engineering techniques
+* Model-Driven Approach
+
+=== Main Process ===
+[[File:splevo-main-process-concept.png|500px|thumb|none|SPLevo Main Process Concept]]
+
+The SPLevo main process concept facilitates the following major steps:
+# Extracting software entity models
+# Model comparsion to identify differences<br>(Variation Point model initialization)
+# Iterative variation point refinement
+# Refactoring Support
+
+'''Main Process Activities'''
+
+On a more detailed level, the activities of the main process are:
+[[File:splevo-main-process-activity-diagram.png|600px|thumb|none|SPLevo Main Process Activities]]
+* Extracting the software entity models
+* Model-Based diffing customized for software entity models
+* Variation Point Model initialization
+* Feature Model Initialization
+* Iterative Process of
+** Selecting variation point analyses
+** Perform analyses and derive refinement recommendations
+** Select favored refinement
+** Apply refinements
+* Clean up models
+* Refactor implementation to a common SPL
+
+=== Status ===
+The SPLevo approach and tooling is in a research and development phase. An initial prototype of the tooling is available in the source repository.
+If you are interested in more details, feel free to contact us.
+
+== Installation ==
+
+Currently, SPLevo is not officially released, but can be installed from the nightly update site:<br>
+http://sdqweb.ipd.kit.edu/eclipse/splevo/nightly/
+
+The update site provides access to:
+# The SPLevo Core
+# Technology Cartridges
+# SPLevo Utiltities 
+The later provides access to a small tool called [[SPLevo/Metrics View]]) but is not required to use SPLevo.
+The only technology cartridge available so far, is the JaMoPP Java Catridge which you should installed because there is no reasonable thing to do without any technology supported.
+
+== Documentation ==
+* [[SPLevo/Quick Start| Quick Start]]
+* [[SPLevo/Software Model Extraction| Software Model Extraction]]
+* [[SPLevo/Difference Analysis|Difference Analysis]]
+* [[SPLevo/Variation Point Model|Variation Point Model]]
+* [[SPLevo/Variation Point Analysis|Variation Point Analysis]]
+* [[SPLevo/Technology Cartridges|Technology Cartridges]]
+* [[SPLevo/Development| Development Guide]]
+** [[SPLevo/Development/Graph Handling| Graph Handling]]
+* SPLevo Case Studies
+** [[SPLevo/Case Studies/Calculator Example| Calculator Example Case Study]]
+** [[SPLevo/Case Studies/ArgoUML-SPL| ArgoUML-SPL Case Study]]
+
+== Getting Help ==
+
+If you have any issues with the SPLevo tooling, feel to contact us (see bottom of this page) or use the palladio JIRA Issue tracking system:<br>
+https://sdqbuild.ipd.kit.edu/jira/browse/SPLEVO
+
+== Open Source Contributions ==
+The SPLevo project facilitates open source components and is also developed in context of the Palladio project.
+Due to this, the project not only aims to provide open source tools by himself but also contributes to other open source projects.
+Examples are the [http://wiki.eclipse.org/EMF_Feature_Model Eclipse EMF Feature Model] project ([[Feature Diagram Editor]]), the [[Palladio Workflow Engine]] and [http://www.palladio-simulator.com/ Palladio] as a whole.
+
+== Tool Recommendations ==
+
+Recommendable tools not required for SPLevo but can make your live a lot easier...
+
+=== ObjectAid UML Explorer ===
+Eclipse plugin to create UML diagrams. Creating class diagrams is free. Creating sequence diagrams requires a license.
+Allows to create a new uml diagram and simply drag&drop the java source files into the diagram.
+* Project Website: http://www.objectaid.com
+* Eclipse Update Site: http://www.objectaid.com/update
+
+=== UMLet UML Drawing ===
+A very lightweight UML drawing plugin for eclipse. It is not really formalized and has no valid model behind it. However, it is quite easy to use and straight forward to explain things, document and communicate
+* Project Website: http://www.umlet.com/
+* There is no update site, just download the plugins jar file into your eclipse's dropins directory.
+
+=== CSV Edit ===
+CSV edit is an eclipse plugin to view csv files in a very handy table view. This can be used, for example, to review persisted analysis results etc.
+* Project Website: http://code.google.com/p/csvedit/
+* Eclipse Update Site: http://csvedit.googlecode.com/svn/trunk/csvedit.update
+According to the CSV Edit website, it is provided under the [http://www.apache.org/licenses/LICENSE-2.0 Apache license 2.0]. However, it is not included in SPLevo, while it is more a recommendation than a requirement.
+
+=== Tarlog Utilities ===
+Some small helpers such as "Open in Explorer" or "Copy File Path".
+* Project Website: https://code.google.com/p/tarlog-plugins/
+
+== References ==
+
+# Benjamin Klatt and Martin Küster. Respecting Component Architecture to Migrate Product Copies to a Software Product Line. In Proceedings of the 17th International Doctoral Symposium on Components and Architecture (WCOP'12), Bertinoro, Italy, June 2012. Young Investigator / Best Paper Award.
+# Martin Küster and Benjamin Klatt. Leveraging Design Decisions in Evolving Systems. In 14th Workshop Software-Reengineering (WSR 2012), Bad-Honnef, Germany, May 02-04 2012.
+# Benjamin Klatt and Klaus Krogmann. Model-Driven Product Consolidation into Software Product Lines. In Proceedings of the 1st Workshop on Model-Based and Model-Driven Software Modernization (MMSM'12), Bamberg, Germany, March 2012. 
+# Benjamin Klatt and Klaus Krogmann. Towards Tool-Support for Evolutionary Software Product Line Development. In 13th Workshop Software-Reengineering (WSR 2011), Bad-Honnef, Germany, May 02-04 2011.
+# Benjamin Klatt and Klaus Krogmann. Towards Tool-Support for Evolutionary Software Product Line Development. Software Technik Trends, 31(2), May 2011.
+
+Links to these publications can be found at: http://sdq.ipd.kit.edu/people/benjamin_klatt/publications/
+
+== Contact ==
+
+Main project contact:<br>
+[http://sdq.ipd.kit.edu/people/benjamin_klatt/ Benjamin Klatt]<br>
+FZI Forschungszentrum Informatik (Karlsruhe)<br>
+E-Mail [mailto:klatt@fzi.de]
