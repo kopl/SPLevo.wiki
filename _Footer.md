@@ -1,4 +1,4 @@
-**Contact**
-KoPL Project
-Project Lead: DevBoost GmBH 
-http://www.kopl-project.org
+**Contact**  
+KoPL Project  
+http://www.kopl-project.org  
+Project Lead: DevBoost GmBH   
