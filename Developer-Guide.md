@@ -10,7 +10,7 @@ http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 * EMF Compare: http://download.eclipse.org/releases/kepler
   * EMF Compare Core
   * EMF Compare IDE UI
-* Orbit Plugins: http://download.eclipse.org/tools/orbit/downloads/drops/R20140114142710/repository/
+* Orbit Plugins: http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
   * Apache Commons Math	
   * Apache Jakarta Log4j
   * Google Guava
