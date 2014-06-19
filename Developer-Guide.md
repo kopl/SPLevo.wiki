@@ -1,4 +1,4 @@
-## Developer Getting Started
+## Getting Started
 
 To start developing for SPLevo, just follow these steps:
 
@@ -8,12 +8,12 @@ http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 **2. Install Dependencies in Eclipse**  
 
 * EMF Compare: http://download.eclipse.org/releases/kepler
-** EMF Compare Core
-** EMF Compare IDE UI
+  * EMF Compare Core
+  * EMF Compare IDE UI
 * Orbit Plugins: http://download.eclipse.org/tools/orbit/downloads/drops/R20140114142710/repository/
-** Apache Commons Math	
-** Apache Jakarta Log4j
-** Google Guava
+  * Apache Commons Math	
+  * Apache Jakarta Log4j
+  * Google Guava
 * EMF Feature Model: http://download.eclipse.org/modeling/emft/featuremodel/update-site/0.8.0/
 * JaMoPP: http://jamopp.org/update_trunk
 * Palladio Workflow Engine (Core Feature only!): http://sdqweb.ipd.kit.edu/eclipse/workflowengine/releases/2.0.3/
