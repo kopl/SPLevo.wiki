@@ -11,6 +11,8 @@ http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
   * Apache Jakarta Log4j
   * Google Guava
 * EMF Feature Model: http://download.eclipse.org/modeling/emft/featuremodel/update-site/0.8.0/
+  * Meta Model
+  * Diagram Editor
 * JaMoPP: http://jamopp.org/update_trunk
 * Palladio Workflow Engine (Core Feature only!): http://sdqweb.ipd.kit.edu/eclipse/workflowengine/releases/2.0.3/
 * Checkstyle: http://eclipse-cs.sf.net/update/
