@@ -12,13 +12,12 @@ http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 **2. Install Dependencies in Eclipse**  
 Import the provided p2f file to trigger automatic installation of the required dependencies:
 https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-development-setup.p2f  
-
-![Right Click -> Import -> Install -> Install Software Items from File](media/images/development/install-dependencies.jpg)
+(_In Eclipse: Right Click -> Import -> Install -> Install Software Items from File_)
 
 **3. Import the Source Code**  
 Import Team ProjectSet from into your Eclipse Workspace:   
-[Eclipse Team Project Set](https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-eclipse-team-project-set.psf)
-
+[Eclipse Team Project Set](https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-eclipse-team-project-set.psf)  
+(_In Eclipse: Right Click -> Import -> Team -> Team Project Set_)
 
 **4. Recommended Development Tools (Optional)**
 
