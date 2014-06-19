@@ -2,20 +2,17 @@
 
 To start developing for SPLevo, just follow these steps:
 
+**0. Configure Git**  
+If not yet done, we would recommend to configure your line end handling to prevent unnecessary changes to text files when working with git. Open a command line / shell and run
+```git config --system core.autocrlf false```
+
 **1. Install Eclipse Kepler Modelling SR2**  
 http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 
 **2. Install Dependencies in Eclipse**  
-
-* Orbit Plugins: http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/
-  * Apache Jakarta Log4j
-  * Google Guava
-* EMF Feature Model: http://download.eclipse.org/modeling/emft/featuremodel/update-site/0.8.0/
-  * Meta Model
-  * Diagram Editor
-* JaMoPP: http://jamopp.org/update_trunk
-* Palladio Workflow Engine (Core Feature only!): http://sdqweb.ipd.kit.edu/eclipse/workflowengine/releases/2.0.3/
-* Checkstyle: http://eclipse-cs.sf.net/update/
+Import the provided p2f file to trigger automatic installation of the required dependencies:
+https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-development-setup.p2f
+![](media/images/development/install-dependencies.jpg)
 
 **3. Import the Source Code**  
 Import Team ProjectSet from into your Eclipse Workspace:   
