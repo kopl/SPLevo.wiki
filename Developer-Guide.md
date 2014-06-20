@@ -28,5 +28,5 @@ Import Team ProjectSet from into your Eclipse Workspace:
 
 **What's next?**
 
-* Be sure you to make yourself familar with out [[Coding Conventions|Development/Coding Conventions]]
+* Be sure you to make yourself familar with out [[Coding Conventions]]
 * Checkout our [[Recommended Development Tools]]
