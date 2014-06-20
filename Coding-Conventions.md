@@ -85,3 +85,10 @@ This will automatically add the header to each new file.
 **For existing files:**  
 If you use JAutodoc, you can configure this code template in your preferences Java > JAutodoc > File Header Section > Add File Header  
 This allows you to insert the header by pressing `Strg + Alt + K`
+
+<link href="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-lightbox/0.7.0/bootstrap-lightbox.min.css" media="all" rel="stylesheet" type="text/css" />
+<script crossorigin="anonymous" src="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-lightbox/0.7.0/bootstrap-lightbox.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+$('.markdown-body img').lightbox();
+</scrip>
