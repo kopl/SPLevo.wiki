@@ -1,5 +1,3 @@
-## Development
-
 You want to start developing for or with SPLevo? Do not miss our Getting Started Guide below.  
 We appriciate any contributions to documentation, code, or ideas. Feel free to fork, send pull requests, or send us a message. 
 
