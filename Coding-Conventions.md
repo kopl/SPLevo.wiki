@@ -2,7 +2,7 @@ SPLevo uses a customized set of checkstyle rules and java formatter configuratio
 https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.releng.codeconventions
 
 ## Eclipse Formatter
-![Eclipse Java Formatter Configuration](media/images/development/Java-formatter-configuration.png =250x)
+![Eclipse Java Formatter Configuration](media/images/development/Java-formatter-configuration.png =100x20)
 ![Eclipse Java Clean Up Configuration](media/images/development/Java-clean-up-configuration.png)
 
 A comfortable way to format code according to the coding conventions is to use the Eclipse Java formatter. To execute the formatter within a Java editor, press (CTRL+SHIFT+F) or right click in the editor and select Source -> Format from the context menu. 
