@@ -1,4 +1,4 @@
-You want to start developing for or with SPLevo? Do not miss our Getting Started Guide below.  
+You want to start developing for or with SPLevo? Do not miss our [[Getting Started Guide|Developer-Guide#getting-started]] below.  
 We appriciate any contributions to documentation, code, or ideas. Feel free to fork, send pull requests, or send us a message. 
 
 We provide further topics about using SPLevo and the software itself. The best page to enter the user documentation area is the wiki's [[Home]].  
