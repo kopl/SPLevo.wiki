@@ -13,6 +13,16 @@ Available from Kepler Update site
 * JVM Monitor: Profiler embedded in Eclipse  
 http://jvmmonitor.org/
 
+### MoreUnit
+Eclipse plugin to support the development of JUnit tests.  
+* Website: http://moreunit.sourceforge.net
+
+### AnyEdit Tools
+Helpful context menu add ons:
+* Website: http://andrei.gmxhome.de/anyedit/
+* Update Site: http://andrei.gmxhome.de/eclipse/
+
+
 ### ObjectAid UML Explorer
 Eclipse plugin to create UML diagrams. Creating class diagrams is free. Creating sequence diagrams requires a license. Allows to create a new uml diagram and simply drag&drop the java source files into the diagram.
 * Project Website: http://www.objectaid.com
