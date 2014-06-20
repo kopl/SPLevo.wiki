@@ -2,6 +2,7 @@ You want to start developing for or with SPLevo? Do not miss our [[Getting Start
 
 We provide further topics about using SPLevo and the software itself. The best page to enter the user documentation area is the wiki's [[Home]].  
 To learn more about the software itself and how to develop for or with it, you can choose from one of the links below:
+* [[Coding Conventions]]
 * [[Recommended Development Tools]]
 * [[External Libraries]]
 
