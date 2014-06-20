@@ -1,9 +1,8 @@
-You want to start developing for or with SPLevo? Do not miss our [[Getting Started Guide|Developer-Guide#getting-started]] below.  
-We appriciate any contributions to documentation, code, or ideas. Feel free to fork, send pull requests, or send us a message. 
+You want to start developing for or with SPLevo? Do not miss our [[Getting Started Guide|Developer-Guide#getting-started]] below. We appriciate any contributions to documentation, code, or ideas. Feel free to fork, send pull requests, or send us a message. 
 
 We provide further topics about using SPLevo and the software itself. The best page to enter the user documentation area is the wiki's [[Home]].  
-To learn more about the software and developing for or with it, you can choose from the sections below:
-* [[Recommended Tools|Development/Recommended Tools]]
+To learn more about the software itself and how to develop for or with it, you can choose from one of the links below:
+* [[Recommended Development Tools]]
 
 
 ## Getting Started
@@ -30,4 +29,4 @@ Import Team ProjectSet from into your Eclipse Workspace:
 **What's next?**
 
 * Be sure you to make yourself familar with out [[Coding Conventions|Development/Coding Conventions]]
-* Checkout our [[recommended development tools|Development/Recommended Tools]]
+* Checkout our [[Recommended Development Tools]]
