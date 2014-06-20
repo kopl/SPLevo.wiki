@@ -1,15 +1,20 @@
 Recommendable tools not essential for SPLevo development but can make your live a lot easier..
 
 ### Tools without many words to say ...
-* EclEmma: http://update.eclemma.org/ (Test Code Coverage)
-* JAutoDoc: http://jautodoc.sourceforge.net/update/ (Support for generating basic JavaDoc and code headers)
-* Windowbuilder: Available from Kepler Update site
-* Memory Analyzer (MAT): Available from Kepler Update site<br>https://www.eclipse.org/mat/
-* JVM Monitor<br>Recommendable Profiler embedded in Eclipse<br>Project Website: http://jvmmonitor.org/
+* EclEmma: Test Coverage Analysis  
+http://update.eclemma.org/
+* JAutoDoc: Generating basic JavaDoc and code headers  
+http://jautodoc.sourceforge.net/update/
+* Windowbuilder: Visual UI designer, producing a bit messy code but good for prototyping  
+Available from Kepler Update site
+* Memory Analyzer (MAT)  
+https://www.eclipse.org/mat/  
+Available from Kepler Update site
+* JVM Monitor: Profiler embedded in Eclipse  
+http://jvmmonitor.org/
 
 ### ObjectAid UML Explorer
-Eclipse plugin to create UML diagrams. Creating class diagrams is free. Creating sequence diagrams requires a license.
-Allows to create a new uml diagram and simply drag&drop the java source files into the diagram.
+Eclipse plugin to create UML diagrams. Creating class diagrams is free. Creating sequence diagrams requires a license. Allows to create a new uml diagram and simply drag&drop the java source files into the diagram.
 * Project Website: http://www.objectaid.com
 * Eclipse Update Site: http://www.objectaid.com/update
 
