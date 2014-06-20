@@ -14,18 +14,16 @@ To do so, check out the code convention project and go to Window -> Preferences.
 
 TO configure the clean up configuration, go to Window -> Preferences. In the new dialog navigate to Java -> Code Style -> Cleanup. Click import and select the file splevo-cleanup-rules.xml from the checked out development project.
 
-<div style="clear: both">&nbsp;</div>
-
-=== Checkstyle ===
+## Checkstyle
 
 To work with the SPLevo code in Eclipse, you must install checkstyle support in your Eclipse IDE: http://eclipse-cs.sourceforge.net/<br>
 In addition, you should configure the java formater and clean up rules provided in this project. This allows you to run the formater and automatically get a formatting that matches the SPLevo checkstyle rules.
 
 To enable a shared checkstyle rule file, we use external checkstyle rule configurations in each project (see: [http://eclipse-cs.sourceforge.net/advanced_team.html | Using checkstyle settings in a team]). To configure this in a project, the .checkstyle file must be placed in the project, and checkstyle must be activates in the .project file.
 
-'''.checkstyle file'''
+**.checkstyle file**
 
-<pre>
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
 <fileset-config file-format-version="1.2.0" simple-config="true" sync-formatter="false">
@@ -36,10 +34,10 @@ To enable a shared checkstyle rule file, we use external checkstyle rule configu
     <file-match-pattern match-pattern="." include-pattern="true"/>
   </fileset>
 </fileset-config>
-</pre>
+```
 
-'''.project File'''
-<pre>
+**.project File**  
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
   ...
@@ -55,15 +53,15 @@ To enable a shared checkstyle rule file, we use external checkstyle rule configu
   <nature>net.sf.eclipsecs.core.CheckstyleNature</nature>
   </natures>
 </projectDescription>
-</pre>
+```
 
-A reasonable tool to support your daily work with java doc is the eclipse plugin [http://jautodoc.sourceforge.net/ JAutoDoc]. It generates good initial java doc comments which you can improve afterwards.
+A reasonable tool to support your daily work with java doc is the eclipse plugin [JAutoDoc](http://jautodoc.sourceforge.net/). It generates good initial java doc comments which you can improve afterwards.
 
-=== Source Code Header ===
+## Source Code Header
 The code is published under the epl. To show this, the following code header should be added to java files.
 If you modify an existing file, add yourself to the list of contributors.
 
-<pre>
+```
 /*******************************************************************************
  * Copyright (c) ${year}
  * 
@@ -75,15 +73,15 @@ If you modify an existing file, add yourself to the list of contributors.
  * Contributors:
  *    CONTRIBUTR_FIRST_AND_LAST_NAME - WORK_DONE (e.g. "initial API and implementation and/or initial documentation")
  *******************************************************************************/
-</pre>
+```
 
-Note ${year} represents the 4-digits year (e.g. 2014) of creation. <tt>${year}</tt> is the notation for the year variable used for code templates in Eclipse as described below.
+Note `${year}` represents the 4-digits year (e.g. 2014) of creation. `${year}` is the notation for the year variable used for code templates in Eclipse as described below.
 
-'''For new files:'''<br>
+**For new files:**  
 Configure this code header for new files in your preferences Java >  Code Style > Code Templates.<br>
 Configure it for Comments > Files and use <tt>${year}</tt> as variable for the year declaration.<br>
 This will automatically add the header to each new file.
 
-'''For existing files'''<br>
-If you use JAutodoc, you can configure this code template in your preferences Java > JAutodoc > File Header Section > Add File Header <br>
-This allows you to insert the header by pressing <tt>Strg + Alt + K</tt>
+**For existing files:**  
+If you use JAutodoc, you can configure this code template in your preferences Java > JAutodoc > File Header Section > Add File Header  
+This allows you to insert the header by pressing `Strg + Alt + K`
