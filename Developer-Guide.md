@@ -1,3 +1,13 @@
+## Development
+
+You want to start developing for or with SPLevo? Do not miss our Getting Started Guide below.  
+We appriciate any contributions to documentation, code, or ideas. Feel free to fork, send pull requests, or send us a message. 
+
+We provide further topics about using SPLevo and the software itself. The best page to enter the user documentation area is the wiki's [[Home]].  
+To learn more about the software and developing for or with it, you can choose from the sections below:
+* [[Recommended Tools|Development/Recommended Tools]]
+
+
 ## Getting Started
 
 To start developing for SPLevo, just follow these steps:
@@ -19,10 +29,7 @@ Import Team ProjectSet from into your Eclipse Workspace:
 [Eclipse Team Project Set](https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-eclipse-team-project-set.psf)  
 (_In Eclipse: Right Click -> Import -> Team -> Team Project Set_)
 
-**4. Recommended Development Tools (Optional)**
+**What's next?**
 
-* EclEmma: http://update.eclemma.org/ (Test Code Coverage)
-* JAutoDoc: http://jautodoc.sourceforge.net/update/ (Support for generating basic JavaDoc and code headers)
-* Windowbuilder: Available from Kepler Update site
-* Memory Analyzer (MAT): Available from Kepler Update site<br>https://www.eclipse.org/mat/
-* JVM Monitor<br>Recommendable Profiler embedded in Eclipse<br>Project Website: http://jvmmonitor.org/
+* Be sure you to make yourself familar with out [[Coding Conventions|Development/Coding Conventions]]
+* Checkout our [[recommended development tools|Development/Recommended Tools]]
