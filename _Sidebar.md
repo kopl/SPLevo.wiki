@@ -5,5 +5,6 @@
   * [[Developer Guide|Developer Guide#getting-started]]
   * [[Recommended Tools|Recommended Development Tools ]]
   * [[Coding Conventions]]
+  * [[Architecture]]
   * [[Technology Cartridges]]
   
