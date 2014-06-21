@@ -7,4 +7,5 @@
   * [[Coding Conventions]]
   * [[Architecture]]
   * [[Technology Cartridges]]
+  * [[Variation Point Model]]
   
