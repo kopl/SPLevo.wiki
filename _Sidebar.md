@@ -3,6 +3,6 @@
 
 * **[[Developer Guide]]**
   * [[Developer Guide|Developer Guide#getting-started]]
-  * [[Recommended Tools]]
+  * [[Recommended Tools|Recommended Development Tools ]]
   * [[Coding Conventions]]
   
