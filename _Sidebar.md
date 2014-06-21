@@ -8,4 +8,6 @@
   * [[Architecture]]
   * [[Technology Cartridges]]
   * [[Variation Point Model]]
+  * UI
+    * [[Icon Handling]]
   
