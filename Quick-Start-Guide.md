@@ -21,11 +21,10 @@ Note: The drag and drop is only available using the Project Explorer as shown in
 The "Variant Names" are filled automatically during the project drag and drop, but you can adapt them afterwards if you want to.<br>
 
 ## Run the Difference Analysis
-
 On the dashboard click the button "Diffing" to start the difference analysis. A pop up notifies you as soon as it finishs.<br>
 <a href="media/images/user/splevo-start-difference-analysis.png"><img src="media/images/user/splevo-start-difference-analysis.png" width="300"></a>
 
-== Variation Point Model (VPM) Initialization ==
+## Variation Point Model (VPM) Initialization
 Click the button "Init VPM". As before, a dialog will confirm the intialization and the models directory will contain the vpm.<br>
 <a href="media/images/user/splevo-init-vpm.png"><img src="media/images/user/splevo-init-vpm.png" width="300"></a>
 
@@ -33,17 +32,16 @@ This initializes a fine granular variation point model (VPM) with each differenc
 
 To see which differences have been detected and are available as variation points, click on the small button below the "Init VPM" button. 
 This will open the current VPM in the Variation Point Explorer.<br>
-<a href="media/images/user/splevo-init-vpm.png"><img src="media/images/user/splevo-init-vpm.png" width="300"></a>
-[[File:splevo-vpexplorer.png|300px]]
+<a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer.png" width="300"></a>
 
 This explorer lets you browse through the resources differing between the product variants to be consolidated. The variation points are presented according to the resources they are contained in.
 
-== Variation Point Model Analysis ==
+## Variation Point Model Analysis
 Now, we are ready to analyze the identified variation points (differences) for any relationships between them.
 
 Click the button "Analyze VPM". A dialog will open to let you select the analyzers you would like to execute.<br>
 Recommendation for the QuickStart: Choose the "JaMoPP Program Dependency Analyzer"<br>
-[[File:analyzer-selection.png|300px]]<br>
+<a href="media/images/user/analyzer-selection.png"><img src="media/images/user/analyzer-selection.png" width="300"></a>
 
 Now, click on the next button. On the following page you can choose between the VPM Graph visualisation or the refinement browser. The former provides a fancy vizualization only, but you should go with VPM Refinement Browser selected by default. Keep the rest of the settings as they are for now, and go with the "finish" button.
 
@@ -51,12 +49,12 @@ This will start the analysis and as soon as it is done, the VPM Refinement Brows
 If you click on a recommended refinement, information about the recommendations are presented in the right margin of the browser. In the center area, you can expand a tree with variation points that will be merged or grouped. (A right click on the Variation Points or contained variants provides you a link to the related source code).
 
 However, you should accept the refinements and click on the small arrow beside of the "SPLevo Refinement Browser" title and choose "Apply Refinements"<br>
-[[File:splevo-refinement-browser.png|300px|SPLevo Refinement Browser]]
+<a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="300"></a>
 
 The variation point model is now adapted according to the refinements and if you use the small button below the "Init VPM" again, the Variation Point Explorer will show you the new, refined version of the variation point model.<br>
-[[File:splevo-vpexplorer-2.png|300px]]
+<a href="media/images/user/splevo-vpexplorer-2.png"><img src="media/images/user/splevo-vpexplorer-2.png" width="300"></a>
 
-== Feature Model Generation ==
+## Product Line Export
 
-Finally, to get a feature representation for discussion with the product management, click on "Generate Feature Model". This will generate a feature model and open it as a feature diagram. The model and diagram files are located in a subdirectory of your consolidation project "models\fm\" in your consolidation project.<br>
-[[File:splevo-feature-model.png|300px]]
+Finally, the Product Lines Export will later on allow to finalize all artifacts required to continue with a single code base product line. Up to knwo, it allows for getting a feature representation of the variability designed so far. Clicking on "Generate Feature Model" will generate a feature model and open it as a feature diagram. The model and diagram files are located in a subdirectory of your consolidation project "models\fm\" in your consolidation project.<br>
+<a href="media/images/user/splevo-feature-model.png"><img src="media/images/user/splevo-feature-model.png" width="300"></a>
