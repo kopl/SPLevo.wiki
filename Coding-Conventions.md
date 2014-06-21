@@ -2,6 +2,9 @@ SPLevo uses a customized set of checkstyle rules and java formatter configuratio
 https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.releng.codeconventions
 
 ## Eclipse Formatter
+<img src="media/images/development/Java-formatter-configuration.png" border="2">
+
+
 ![Eclipse Java Formatter Configuration](media/images/development/Java-formatter-configuration.png)
 ![Eclipse Java Clean Up Configuration](media/images/development/Java-clean-up-configuration.png)
 
