@@ -15,6 +15,9 @@ To do so, check out the code convention project and go to Window -> Preferences.
 
 TO configure the clean up configuration, go to Window -> Preferences. In the new dialog navigate to Java -> Code Style -> Cleanup. Click import and select the file splevo-cleanup-rules.xml from the checked out development project.
 
+
+<div style="clear:both">&nbsp;</div>
+
 ## Checkstyle
 
 To work with the SPLevo code in Eclipse, you must install checkstyle support in your Eclipse IDE: http://eclipse-cs.sourceforge.net/<br>
