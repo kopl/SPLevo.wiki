@@ -1,7 +1,8 @@
 The Variation Point Model (VPM) is a meta model to describe and design the variation points of a software product line.<br>
 Within the SPLevo process, it is typically initialized based on the  very fine grained differences identified during the [[Difference Analysis]] and iteratively refined based on the results of the [[Variation Point Analysis]].
 
-## VPM Extensions (part of the [[Technology Cartridges]])
+## VPM Extensions 
+(part of the [[Technology Cartridges]])
 The Software Element within the general VPM is a generic and technology independent representation of a software element.
 A Technology Cartridge can specify a technology specific software element (e.g. JaMoPPSoftwareElement) which extends the SoftwareElement (or JavaSoftwareElement if this can be opened in the Eclipse Java Editor).
 
@@ -18,4 +19,4 @@ A specific SoftwareElement must provide a reasonable equality check. During the 
 
 ## VPM Meta Model
 
-https://anonymous:anonymous@svnserver.informatik.kit.edu/i43/svn/code/SPLevo/Core/trunk/VPM/org.splevo.vpm/model/vpm.png
+![](https://raw.githubusercontent.com/kopl/SPLevo/master/VPM/org.splevo.vpm/model/vpm.png)
