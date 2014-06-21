@@ -10,4 +10,7 @@
   * [[Variation Point Model]]
   * UI
     * [[Icon Handling]]
+  * Quality Assurance (QS)
+    * [[Unit Tests]]
+    * [[Continuous Integration]]
   
