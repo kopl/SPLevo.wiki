@@ -1,0 +1,2 @@
+The code developed for SPLevo must be covered with unit tests. Our continues integration takes care for the test automation but every developer should ensure, that he covers his code with a maximum of tests as possible. Also to make sure nobody who touches his original code might break it by accident. So protect yourself!
+Some helpful information about how to write unit tests for Eclipse Plugin projects are documented here: [Plugin Test Projects](https://sdqweb.ipd.kit.edu/wiki/Plugin_Test_Projects)
