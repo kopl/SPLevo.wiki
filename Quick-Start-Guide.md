@@ -1,7 +1,7 @@
 This is a short introduction how to create a SPLevo project and analyze your product copies.
 
 ## Preparation
-To follow this quick start, it is recommended to download the [[Calculator Example]]. Extract the two Eclipse projects contained in the calculator example zip archive and import them into your eclipse workspace.
+To follow this quick start, it is recommended to download the [Calculator Example](https://sdqweb.ipd.kit.edu/wiki/Calculator_Example). Extract the two Eclipse projects contained in the calculator example zip archive and import them into your eclipse workspace.
 
 Install the SPLevo Core and JaMoPP Java Cartridge from the nightly update site:<br>
 http://sdqweb.ipd.kit.edu/eclipse/splevo/nightly/
@@ -55,6 +55,5 @@ The variation point model is now adapted according to the refinements and if you
 <a href="media/images/user/splevo-vpexplorer-2.png"><img src="media/images/user/splevo-vpexplorer-2.png" width="300"></a>
 
 ## Product Line Export
-
 Finally, the Product Lines Export will later on allow to finalize all artifacts required to continue with a single code base product line. Up to knwo, it allows for getting a feature representation of the variability designed so far. Clicking on "Generate Feature Model" will generate a feature model and open it as a feature diagram. The model and diagram files are located in a subdirectory of your consolidation project "models\fm\" in your consolidation project.<br>
 <a href="media/images/user/splevo-feature-model.png"><img src="media/images/user/splevo-feature-model.png" width="300"></a>
