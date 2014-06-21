@@ -2,7 +2,7 @@ SPLevo uses a customized set of checkstyle rules and java formatter configuratio
 https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.releng.codeconventions
 
 ## Eclipse Formatter
-<a href="media/images/development/Java-formatter-configuration.png"><img src="media/images/development/Java-formatter-configuration.png" width="300" style="float:right"></a>
+<a href="media/images/development/Java-formatter-configuration.png"><img src="media/images/development/Java-formatter-configuration.png" width="300" rel="lightbox"></a>
 
 
 ![Eclipse Java Formatter Configuration](media/images/development/Java-formatter-configuration.png)
