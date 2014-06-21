@@ -2,9 +2,7 @@ SPLevo uses a customized set of checkstyle rules and java formatter configuratio
 https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.releng.codeconventions
 
 ## Eclipse Formatter
-<a href="media/images/development/Java-formatter-configuration.png"><img src="media/images/development/Java-formatter-configuration.png" width="300" alt="Eclipse Java Formatter Configuration" align="right"></a>
-
-<a href="media/images/development/Java-clean-up-configuration.png"><img src="media/images/development/Java-formatter-configuration.png" width="300" alt="Eclipse Java Clean Up Configuration" align="right"></a>
+<a href="media/images/development/Java-formatter-configuration.png"><img src="media/images/development/Java-formatter-configuration.png" width="200" alt="Eclipse Java Formatter Configuration" align="right"></a>
 
 A comfortable way to format code according to the coding conventions is to use the Eclipse Java formatter. To execute the formatter within a Java editor, press (CTRL+SHIFT+F) or right click in the editor and select Source -> Format from the context menu. 
 
@@ -12,6 +10,8 @@ We provide an according formatter and clean up configurations with coding conven
 
 It is recommended to configuer those rules for your whole workspace.
 To do so, check out the code convention project and go to Window -> Preferences. In the new dialog navigate to Java -> Code Style -> Formatter. Click import and select the file splevo-code-formatter.xml from the checked out development project.
+
+<a href="media/images/development/Java-clean-up-configuration.png"><img src="media/images/development/Java-clean-up-configuration.png" width="200" alt="Eclipse Java Clean Up Configuration" align="right"></a>
 
 TO configure the clean up configuration, go to Window -> Preferences. In the new dialog navigate to Java -> Code Style -> Cleanup. Click import and select the file splevo-cleanup-rules.xml from the checked out development project.
 
