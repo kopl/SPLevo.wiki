@@ -11,10 +11,6 @@ To learn more about the software itself and how to develop for or with it, you c
 
 To start developing for SPLevo, just follow these steps:
 
-**0. Configure Git**  
-If not yet done, we would recommend to configure your line end handling to prevent unnecessary changes to text files when working with git. Open a command line / shell and run
-```git config --system core.autocrlf false```
-
 **1. Install Eclipse Kepler Modelling SR2**  
 http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 
