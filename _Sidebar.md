@@ -2,7 +2,7 @@
   * [[Quick Start Guide]]
 
 * **[[Developer Guide]]**
-  * [[Developer Guide|Developer Guide#getting-started]]
+  * [[Getting Started|Developer Guide#getting-started]]
   * [[Recommended Tools|Recommended Development Tools ]]
   * [[Coding Conventions]]
   * [[Architecture]]
