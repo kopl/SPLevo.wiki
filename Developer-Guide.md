@@ -15,7 +15,7 @@ To start developing for SPLevo, just follow these steps:
 http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
 
 Make sure your workspace is configured with UTF-8 and Unix Line ends  
-<a href="media/images/development/eclipse-workspace-settings"><img src="media/images/development/eclipse-workspace-settings.png" width="50" alt="Eclipse Workspace Configuration"></a>
+<a href="media/images/development/eclipse-workspace-settings.png"><img src="media/images/development/eclipse-workspace-settings.png" width="50" alt="Eclipse Workspace Configuration"></a>
 
 **2. Install Dependencies in Eclipse**  
 Import the provided p2f file to trigger automatic installation of the required dependencies:
