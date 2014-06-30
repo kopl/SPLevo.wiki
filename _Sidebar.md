@@ -7,6 +7,7 @@
   * [[Coding Conventions]]
   * [[Architecture]]
   * [[Technology Cartridges]]
+    * [[JaMoPP Cartridge (Java)|JaMoPP Cartridge]]
   * [[Variation Point Model]]
   * UI
     * [[Icon Handling]]
