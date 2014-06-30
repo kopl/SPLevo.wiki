@@ -1,5 +1,11 @@
-The Variation Point Model (VPM) is a meta model to describe and design the variation points of a software product line.<br>
-Within the SPLevo process, it is typically initialized based on the  very fine grained differences identified during the [[Difference Analysis]] and iteratively refined based on the results of the [[Variation Point Analysis]].
+The Variation Point Model (VPM) describes the variability of a software product line on a software design level in terms of variation point structures and characteristics.<br>
+Within the SPLevo process, a VPM is initialized based on the very fine grained differences identified during the [[Difference Analysis]] and iteratively refined based on the results of the [[Variation Point Analysis]].
+
+
+## VPM Meta Model
+
+![](https://raw.githubusercontent.com/kopl/SPLevo/master/VPM/org.splevo.vpm/model/vpm.png)
+
 
 ## VPM Extensions 
 (part of the [[Technology Cartridges]])
@@ -16,7 +22,3 @@ The software elements stored should be as lightweight as possible. Data volume a
 
 #### Sofware Element Equality
 A specific SoftwareElement must provide a reasonable equality check. During the processing, especially during the analyzes, multiple software elements linking to the same original software element (e.g. AST node) might be created and might need to be checked for equality. This requires to identify to software elements as equal if they link to the same original software element.
-
-## VPM Meta Model
-
-![](https://raw.githubusercontent.com/kopl/SPLevo/master/VPM/org.splevo.vpm/model/vpm.png)
