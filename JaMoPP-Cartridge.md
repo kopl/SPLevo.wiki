@@ -12,3 +12,24 @@ In the cache, the paths to registered jar files are stored. This allows for relo
 ### Extraction & Diffing
 In this phase, jar and java files contained in the provided project paths are located and pro-cessed. First, the jar files are registered in the JavaClasspath of the ResourceSet and regis-tered in the ReferenceCache. Next, all java files are parsed and according JavaResources are registered in the ResourceSet. Next, the resolving is done for all resources, which triggers the filing of the ReferenceCache. When the resolving is done, the cache is persisted in the file system.
 The difference analysis does not note the reference cache. It processes the already loaded ResourceSets only.
+
+### VPM Initialization
+
+### VPM Analysis (and further processing)
+To work with an existing varation point model, the VPM utility class provides support for loading the model while ensuring the required EMF meta models are registered before:
+https://github.com/kopl/SPLevo/blob/master/VPM/org.splevo.vpm/src/org/splevo/vpm/VPMUtil.java
+
+The load method accepts a prepared ResourceSet. This allows for registering the according cache files to improve the on demand resolving of references.
+
+The following code snippet illustrates how the extraction service can be used to prepare a ResourceSet. In the background, all registered technology specific extraction services are contacted to improve 
+
+```java
+ResourceSetImpl resourceSet = new ResourceSetImpl();
+
+List<String> sourceModelPaths = Lists.newArrayList();
+sourceModelPaths.add(splevoProject.getSourceModelPathLeading());
+sourceModelPaths.add(splevoProject.getSourceModelPathIntegration());
+
+DefaultExtractionService extractionService = new DefaultExtractionService();
+extractionService.prepareResourceSet(resourceSet, sourceModelPaths);
+```
