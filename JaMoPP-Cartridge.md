@@ -14,10 +14,11 @@ In this phase, jar and java files contained in the provided project paths are lo
 The difference analysis does not note the reference cache. It processes the already loaded ResourceSets only.
 
 ### VPM Initialization
+The VPM is initialized from the differences detected before. As the caches are already in place and loaded by the difference analysis, no explicit treatment is required.
+If the VPM is created in memory, the [VPMUtil class](https://github.com/kopl/SPLevo/blob/master/VPM/org.splevo.vpm/src/org/splevo/vpm/VPMUtil.java) provides a save method to store the model in the file system.
 
 ### VPM Analysis (and further processing)
-To work with an existing varation point model, the VPM utility class provides support for loading the model while ensuring the required EMF meta models are registered before:
-https://github.com/kopl/SPLevo/blob/master/VPM/org.splevo.vpm/src/org/splevo/vpm/VPMUtil.java
+To work with an existing varation point model, the [VPMUtil class](https://github.com/kopl/SPLevo/blob/master/VPM/org.splevo.vpm/src/org/splevo/vpm/VPMUtil.java) provides support for loading the model while ensuring the required EMF meta models are registered before.
 
 The load method accepts a prepared ResourceSet. This allows for registering the according cache files to improve the on demand resolving of references.
 
