@@ -3,7 +3,7 @@
 Working with software implementations on a model level requires parsing the code and re-solving any references between the elements. Reference resolving has to been done accord-ing to the complex resolution logic of java. This is fully supported by JaMoPP, but requires a lot of processing resources. To improve the overall performance of the tooling, the resolved references are stored in a cache and transparently integrated in the EMF resources for reuse.
 
 As shown in the figure below, the reference cache is filled during Extraction & Diffing and loaded during the later phases.<br>
-<a href="media/images/development/JaMoPP-Cartridge-ResourceHandling.png"><img src="media/images/development/JaMoPP-Cartridge-ResourceHandling.png" width="500" alt="New Consolidation Project"></a>
+<a href="media/images/development/JaMoPP-Cartridge-ResourceHandling.png"><img src="media/images/development/JaMoPP-Cartridge-ResourceHandling.png" width="100%" alt="New Consolidation Project"></a>
 
 ### Cache Concept
 To fill the cache, the resolving is done by the standard `EcoreUtil#resolve()` method, but with the cache in between. The cache registers when a proxy URI of a resource is resolved, and tracks the proxy URI and the resolved target URI pointing to the referenced element.
