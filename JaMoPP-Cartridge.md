@@ -24,6 +24,7 @@ The load method accepts a prepared ResourceSet. This allows for registering the 
 The following code snippet illustrates how the extraction service can be used to prepare a ResourceSet. In the background, all registered technology specific extraction services are contacted to improve 
 
 ```java
+/* *** Prepare ResourceSet *** */
 ResourceSetImpl resourceSet = new ResourceSetImpl();
 
 List<String> sourceModelPaths = Lists.newArrayList();
@@ -32,4 +33,8 @@ sourceModelPaths.add(splevoProject.getSourceModelPathIntegration());
 
 DefaultExtractionService extractionService = new DefaultExtractionService();
 extractionService.prepareResourceSet(resourceSet, sourceModelPaths);
+
+/* *** Load Model *** */
+File vpmFile = new File("my/model/path/MyModel.vpm");
+VariationPointModel vpm = VPMUtil.loadVariationPointModel(vpmFile, resourceSet);
 ```
