@@ -1,5 +1,6 @@
 * **User Guide**
   * [[Quick Start Guide]]
+  * [[Installation]]
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
