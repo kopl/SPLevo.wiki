@@ -18,7 +18,7 @@ To initialize a viewer with this proxy the following code can be used:
 
 Further information can also be found at: http://www.bar54.de/blog/2012/12/graphstream-api-custom-label-attribute-proxy/
 
-== Debug Visualisation ==
+## Debug Visualisation
 To get a fast visualisation of a current graph instance (e.g. for debugging), you just need to invoke
 
 ```java
