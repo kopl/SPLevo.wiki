@@ -2,9 +2,9 @@
   * [[Quick Start Guide]]
   * [[Installation]]
   * [[Variability Analysis]]
-    * [[Code Location]]
-    * [[Program Dependencies]]
-    * [[Shared Terms]]
+    * [[Code Location|Code Location Variability Analysis]]
+    * [[Program Dependencies|Program Dependencies Variability Analysis]]
+    * [[Shared Terms|Shared Terms Variability Analysis]]
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
