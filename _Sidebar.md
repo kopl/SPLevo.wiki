@@ -1,6 +1,10 @@
 * **User Guide**
   * [[Quick Start Guide]]
   * [[Installation]]
+  * [[Variability Analysis]]
+    * [[Code Location]]
+    * [[Program Dependencies]]
+    * [[Shared Terms]]
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
