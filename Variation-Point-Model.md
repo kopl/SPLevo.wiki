@@ -1,5 +1,5 @@
 The Variation Point Model (VPM) describes the variability of a software product line on a software design level in terms of variation point structures and characteristics.<br>
-Within the SPLevo process, a VPM is initialized based on the very fine grained differences identified during the [[Difference Analysis]] and iteratively refined based on the results of the [[Variation Point Analysis]].
+Within the SPLevo process, a VPM is initialized based on the very fine grained differences identified during the [[Difference Analysis]] and iteratively refined based on the results of the [[Variability Analysis]].
 
 
 ## VPM Meta Model
