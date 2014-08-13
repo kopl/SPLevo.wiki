@@ -39,7 +39,7 @@ Recommendation for the QuickStart: Choose the "JaMoPP Program Dependency Analyze
 Now, click on the next button. On the following page you can choose between the VPM Graph visualisation or the refinement browser. The former provides a fancy vizualization only, but you should go with VPM Refinement Browser selected by default. Keep the rest of the settings as they are for now, and go with the "finish" button.
 
 This will start the analysis. As soon as it is done, the VPM Refinement Browser is opened and recommends reasonable merges and groupings of the variation points based on the relationships identified between them.
-<a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="300"></a>
+<a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="400"></a>
 
 If you click on a recommended refinement, information about the recommendations are presented in the right margin of the browser. In the center area, you can expand a tree with variation points that will be merged or grouped. (A right click on the Variation Points or contained variants provides you a link to the related source code).
 Finally, at the bottom right, relationships detected between variation points are visualized as a graph and allows you to easily identify central variation points and relationship clusters.
