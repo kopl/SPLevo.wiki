@@ -7,39 +7,29 @@ Install the SPLevo Core and JaMoPP Java Cartridge from the nightly update site:<
 http://sdqweb.ipd.kit.edu/eclipse/splevo/nightly/
 
 ## Create a new Consolidation Project
-Create a new project by File -> New -> Consolidation Project (located in the in SPLevo category).<br>
+Create a new project using the SPLevo menu and select "New Consolidation Project" (see Screenshot below).<br>
 <a href="media/images/user/new-consolidation-project.png"><img src="media/images/user/new-consolidation-project.png" width="300" alt="New Consolidation Project"></a>
 
-This will automatically a new project with a SPLevo project file, switch to the SPLevo perspective and open the SPLevo Analysis Dashboard:<br>
+A wizard will ask your to provide a name for your consolidation project and lets you select the projects to consolidate<br>
+<a href="media/images/user/new-consolidation-project-name.png"><img src="media/images/user/new-consolidation-project-name.png" width="300" alt="New consolidation project name"></a>
+<a href="media/images/user/new-consolidation-project-projects.png"><img src="media/images/user/new-consolidation-project-projects.png" width="300" alt="New consolidation project projects"></a>
+
+Provide a reasonable name, select the projects you want to consolidate, provide names for the variants, and click finish.
+
+You will be presented with the [[SPLevo Dashboard]] to control your consolidation:<br>
 <a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/splevo-dashboard.png" width="300"></a>
 
-## Choose Projects to Analyze
-On the SPLevo Dashboard, click on the button "Project Selection", or on the tab "source projects" and drag and drop the leading and integration projects to be analyzed in the according widgets.<br>
-<a href="media/images/user/project-selection.png"><img src="media/images/user/project-selection.png" width="300"></a>
-
-Note: The drag and drop is only available using the Project Explorer as shown in the screenshot.<br>
-The "Variant Names" are filled automatically during the project drag and drop, but you can adapt them afterwards if you want to.<br>
-
-## Run the Difference Analysis
-On the dashboard click the button "Diffing" to start the difference analysis. A pop up notifies you as soon as it finishs.<br>
-<a href="media/images/user/splevo-start-difference-analysis.png"><img src="media/images/user/splevo-start-difference-analysis.png" width="300"></a>
-
-## Variation Point Model (VPM) Initialization
-Click the button "Init VPM". As before, a dialog will confirm the intialization and the models directory will contain the vpm.<br>
-<a href="media/images/user/splevo-init-vpm.png"><img src="media/images/user/splevo-init-vpm.png" width="300"></a>
-
-This initializes a fine granular variation point model (VPM) with each difference being represented as one variation point including the according variants. The VPM is used in the downstream process to develop the variability of the future product-line.
-
-To see which differences have been detected and are available as variation points, click on the small button below the "Init VPM" button. 
-This will open the current VPM in the Variation Point Explorer.<br>
+To start over, click the "Init VPM" button. Your product copies will be analyzed for differences between them and a [[variation point model]] (VPM) will be opened in the VP Explorer on the left.<br>
 <a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer.png" width="300"></a>
 
 This explorer lets you browse through the resources differing between the product variants to be consolidated. The variation points are presented according to the resources they are contained in.
 
+At this point, you are presented with a fine granular VPM with each difference being represented as one variation point (VP) including the according variants. The VPM is used in the downstream process to design the variability of the future spoftware productline.
+
 ## Variation Point Model Analysis
 Now, we are ready to analyze the identified variation points (differences) for any relationships between them.
 
-Click the button "Analyze VPM". A dialog will open to let you select the analyzers you would like to execute.<br>
+Click the button "Refine VPM". A dialog will open to let you select the analyzers you would like to execute.<br>
 Recommendation for the QuickStart: Choose the "JaMoPP Program Dependency Analyzer"<br>
 <a href="media/images/user/analyzer-selection.png"><img src="media/images/user/analyzer-selection.png" width="300"></a>
 
