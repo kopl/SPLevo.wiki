@@ -5,6 +5,7 @@
     * [[Code Location|Code Location Variability Analysis]]
     * [[Program Dependencies|Program Dependencies Variability Analysis]]
     * [[Shared Terms|Shared Terms Variability Analysis]]
+  * [[SPLevo Dashboard]]
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
@@ -20,5 +21,4 @@
   * Quality Assurance (QS)
     * [[Unit Tests]]
     * [[Continuous Integration]]
-  * [[SPLevo Dashboard]]
   
