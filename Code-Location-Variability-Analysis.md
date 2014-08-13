@@ -7,5 +7,5 @@ However, there is no need for two modifications at the same location to contribu
 
 ## Configuration
 The analyzer does not require any specific configuration:<br>
-<a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/analyzer-code-location.png" width="300"></a>
+<a href="media/images/user/analyzer-code-location.png"><img src="media/images/user/analyzer-code-location.png" width="300"></a>
 
