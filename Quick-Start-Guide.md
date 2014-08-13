@@ -29,21 +29,26 @@ At this point, you are presented with a fine granular VPM with each difference b
 ## Variation Point Model Analysis
 Now, we are ready to analyze the identified variation points (differences) for any relationships between them.
 
-Click the button "Refine VPM". A dialog will open to let you select the analyzers you would like to execute.<br>
-Recommendation for the QuickStart: Choose the "JaMoPP Program Dependency Analyzer"<br>
+Click the button "Refine VPM":<br>
+<a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/splevo-dashboard.png" width="300"></a>
+
+A dialog will open to let you select the analyzers you would like to execute.<br>
+Recommendation for the QuickStart: Choose the "JaMoPP Program Dependency Analyzer":<br>
 <a href="media/images/user/analyzer-selection.png"><img src="media/images/user/analyzer-selection.png" width="300"></a>
 
 Now, click on the next button. On the following page you can choose between the VPM Graph visualisation or the refinement browser. The former provides a fancy vizualization only, but you should go with VPM Refinement Browser selected by default. Keep the rest of the settings as they are for now, and go with the "finish" button.
 
-This will start the analysis and as soon as it is done, the VPM Refinement Browser is opened and recommends reasonable merges and groupings of the variation points based on the relationships identified between them.
-If you click on a recommended refinement, information about the recommendations are presented in the right margin of the browser. In the center area, you can expand a tree with variation points that will be merged or grouped. (A right click on the Variation Points or contained variants provides you a link to the related source code).
-
-However, you should accept the refinements and click on the small arrow beside of the "SPLevo Refinement Browser" title and choose "Apply Refinements"<br>
+This will start the analysis. As soon as it is done, the VPM Refinement Browser is opened and recommends reasonable merges and groupings of the variation points based on the relationships identified between them.
 <a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="300"></a>
 
-The variation point model is now adapted according to the refinements and if you use the small button below the "Init VPM" again, the Variation Point Explorer will show you the new, refined version of the variation point model.<br>
+If you click on a recommended refinement, information about the recommendations are presented in the right margin of the browser. In the center area, you can expand a tree with variation points that will be merged or grouped. (A right click on the Variation Points or contained variants provides you a link to the related source code).
+Finally, at the bottom right, relationships detected between variation points are visualized as a graph and allows you to easily identify central variation points and relationship clusters.
+A double click on a variation point node opens the according code locations.
+
+However, you should accept the refinements and click on the small "play" icon in the top right corner of the refinement browser.
+The variation point model is now adapted according to the refinements and its new version is opened in the VP Explorer.<br>
 <a href="media/images/user/splevo-vpexplorer-2.png"><img src="media/images/user/splevo-vpexplorer-2.png" width="300"></a>
 
 ## Product Line Export
-Finally, the Product Lines Export will later on allow to finalize all artifacts required to continue with a single code base product line. Up to knwo, it allows for getting a feature representation of the variability designed so far. Clicking on "Generate Feature Model" will generate a feature model and open it as a feature diagram. The model and diagram files are located in a subdirectory of your consolidation project "models\fm\" in your consolidation project.<br>
+In the future, the "Refactor Copies" and "Export SPL" will later on allow you to finalize all artifacts required to continue with a single code base product line. Up to know, the refactoring functonality is in an early prototype stage. However, you can already use the export to receive a a feature representation of the variability designed. Clicking on "Export SPL" will generate an EMF Feature Model and open it as a feature diagram. The model and diagram files are located in a subdirectory of your consolidation project (i.e., "models\fm\").<br>
 <a href="media/images/user/splevo-feature-model.png"><img src="media/images/user/splevo-feature-model.png" width="300"></a>
