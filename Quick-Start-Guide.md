@@ -19,6 +19,9 @@ Provide a reasonable name, select the projects you want to consolidate, provide 
 You will be presented with the [[SPLevo Dashboard]] to control your consolidation:<br>
 <a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/splevo-dashboard.png" width="300"></a>
 
+The leading project represents the fixture of your consolidation. It provides the code base for the future software product line. The other copies are denoted as integration copies as they are integrated with according variability mechanisms into the code base of the leading copy.
+
+## Find differences and initialize Variation Point Model
 To start over, click the "Init VPM" button. Your product copies will be analyzed for differences between them and a [[variation point model]] (VPM) will be opened in the VP Explorer on the left.<br>
 <a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer.png" width="300"></a>
 
