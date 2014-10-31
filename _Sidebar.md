@@ -1,6 +1,7 @@
 * **User Guide**
   * [[Quick Start Guide]]
   * [[Installation]]
+  * [[Variability Design]]
   * [[Variability Analysis]]
     * [[Code Location|Code Location Variability Analysis]]
     * [[Program Dependencies|Program Dependencies Variability Analysis]]
