@@ -39,3 +39,26 @@ extractionService.prepareResourceSet(resourceSet, sourceModelPaths);
 File vpmFile = new File("my/model/path/MyModel.vpm");
 VariationPointModel vpm = VPMUtil.loadVariationPointModel(vpmFile, resourceSet);
 ```
+
+### Components
+
+#### JaMoPP Extractor Component
+The JaMoPP Extractor Component contributes an extension to extract EMF-based JaMoPP models from Java code.
+
+#### JaMoPP Merge Decider Component
+The JaMoPP Merge Decider Component contributes an extension to identify variation points in Ja-MoPP Java models, which can be merged with each other.
+
+#### JaMoPP Dependency Analyzer Component
+The JaMoPP Dependency Analyzer Component contributes an extension to determine dependencies in JaMoPP Java models.
+
+#### JaMoPP Semantic Content Provider Component
+The JaMoPP Semantics Content Provider Component contributes an extension to extract terms from software elements to be processed by the technology independent semantic analyzer.
+
+#### JaMoPP Refactoring Component
+The JaMoPP Refactoring Component contributes extensions to refactor JaMoPP Java models for introducing variability mechanisms during product-line consolidation.
+
+#### JaMoPP Java Model Component
+The JaMoPP Java Model Component contributes an EMF-based model for representing Java pro-grams. Using wrappers it is integrated into the VPM for generically representing Java software artifacts.
+
+#### JaMoPP Java Editor Component
+The JaMoPP Java Editor component contributes an editor for displaying and highlighting Java pro-grams with respect to variability mapping and implementation.
