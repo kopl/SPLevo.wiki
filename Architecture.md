@@ -12,3 +12,4 @@ The componentes are organized in three categories:
 * [[Infrastructure Components]]
 * [[Components for Product-Consolidation]]
 * [[Components for Product-Line Maintenance]]
+* [[Components for Technology Specifics]] (Technology Cartridges)
