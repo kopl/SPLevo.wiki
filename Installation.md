@@ -4,7 +4,7 @@ SPLevo can be installed in two steps:
 
 1. Install [Eclipse Kepler](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2)   (Modelling Package recommended)
 2. Install SPLevo through the [Eclipse Update Site Mechanism](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-124.htm)  
-SPLevo Update Site: http://sdqweb.ipd.kit.edu/eclipse/splevo/nightly/
+SPLevo Update Site: http://www.kopl-project.org/updatesite
 
 To get started with SPLevo you might want to check the [[Quick Start Guide]]
 
