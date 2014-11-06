@@ -4,7 +4,7 @@ This is a short introduction how to create a SPLevo project and analyze your pro
 To follow this quick start, it is recommended to download the [Calculator Example](https://sdqweb.ipd.kit.edu/wiki/Calculator_Example). Extract the two Eclipse projects contained in the calculator example zip archive and import them into your eclipse workspace.
 
 Install the SPLevo Core and JaMoPP Java Cartridge from the nightly update site:<br>
-http://sdqweb.ipd.kit.edu/eclipse/splevo/nightly/
+http://www.kopl-project.org/updatesite
 
 ## Create a new Consolidation Project
 Create a new project using the SPLevo menu and select "New Consolidation Project" (see Screenshot below).<br>
