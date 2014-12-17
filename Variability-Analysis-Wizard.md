@@ -1,4 +1,4 @@
-When you click the button "Refine VPM" the Variability Analysis Wizard will be opened
+When you click the button "Refine VPM" in the Splevo Dashbord the Variability Analysis Wizard will be opened
 Click the button "Refine VPM":<br>
 <a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/splevo-dashboard.png" width="300"></a>
 
