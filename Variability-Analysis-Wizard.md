@@ -1,8 +1,8 @@
-When you click the button "Refine VPM" in the Splevo Dashbord the Variability Analysis Wizard will be opened.
+When you click the button "Refine VPM" in the [[SPLevo Daashbord]] the Variability Analysis Wizard will be opened.
 <br>
 
-<a href="media/images/user/splevo-dashboard.png"><img src="media/images/user/analyzer-selection.png" width="300"></a>
+<a href="media/images/user/analyzer-selection.png"><img src="media/images/user/analyzer-selection.png"></a>
 
-It allows you to select and configure analyzers that use different approaches and heuristics to relate variants in the Variation Point Model to each other. This analysis is required to define sets of code variants within and across resources that need to enabled or disabled together to build a fully-functional feature.
+It allows you to select and configure analyzers that use different approaches and heuristics to relate variants in the Variation Point Model to each other. This analysis is required to define sets variants within and across resources that need to enabled or disabled together to build a self-contained, functional productline feature.
 
 The available analyzers are described in the section [[Variability Analysis]].
