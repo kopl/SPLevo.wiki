@@ -7,4 +7,4 @@ You can investigate each refinement by clicking it. Then in the right part of th
 
 The Refinement Browser also shows a graph for the variation points and their relationships. This graph can be used to identify central variation points and relationship clusters. Here a double click on a variation point node opens the according code locations.
 
-After investigating the refinements you can accept them from the "play" icon in the top right corner of the Refinement Browser. Next, the refined Variation Point Model will be shown in the [[Variation Point Explorer]].
+After investigating the refinements you can accept them from the "play" icon in the top right corner of the Refinement Browser. Next, the refined Variation Point Model will be shown in the [[VPM Explorer]].
