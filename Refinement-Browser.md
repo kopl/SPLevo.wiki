@@ -1,7 +1,7 @@
 After you finished [[Variability Analysis]] one of the analyzers, you can investigate the found relationships in the refinement browser. 
 
 The VPM Refinement Browser shows the merges and groupings of the variants and variation points that are based on the relationships identified with the used analyzer.
-<a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="500"></a>
+<a href="media/images/user/splevo-refinement-browser.png"><img src="media/images/user/splevo-refinement-browser.png" width="600"></a>
 
 You can investigate each refinement by clicking it. Then in the right part of the Refinement Browser detailed information about the refinement is presented. In the center area, you can see a tree with variation points that will be merged or grouped with the selected refinement. To see the related code in the original resources you can click a variation point or a variant.
 
