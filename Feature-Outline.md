@@ -1,3 +1,6 @@
-The Feature Outline provides a preview of a feature-based representation for a Variation Point Model. The term feature is aligned with common terminology in product-line engineering and describes a single element of program functionality that can be disabled or enabled independently. Typically the realization of a feature requires a set of changes (i.e. variant selections for respective variation points). In SPLevo features are the final result of refining the initial variation point model. 
+The Feature Outline provides a preview of a feature-based representation for a Variation Point Model. 
 
 <a href="media/images/user/splevo-feature-outline.png"><img src="media/images/user/splevo-feature-outline.png" width="300" alt="SPLevo Feature Outline"></a>
+
+The term feature is aligned with common terminology in product-line engineering and describes a single element of program functionality that can be disabled or enabled independently. Typically the realization of a feature requires a set of changes (i.e. variant selections for respective variation points). In SPLevo features are the final result of refining the initial variation point model. 
+
