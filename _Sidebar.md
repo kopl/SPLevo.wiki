@@ -3,10 +3,10 @@
   * [[Installation]]
   * [[Variability Design]]
     * [[VPM Explorer]]
-    * [[Feature Outline]]
     * [[Variability Analysis Wizard]]
-    * [[Variability Properties View]]
     * [[Refinement Browser]]
+    * [[Feature Outline]]
+    * [[Variability Properties View]]
 
   * [[Variability Analysis]]
     * [[Code Location|Code Location Variability Analysis]]
