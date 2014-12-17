@@ -1,0 +1,1 @@
+The VPM Explores provides allows you to investigate all found variation points for a consolidation project.
