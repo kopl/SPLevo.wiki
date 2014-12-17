@@ -7,6 +7,8 @@
     * [[Program Dependencies|Program Dependencies Variability Analysis]]
     * [[Shared Terms|Shared Terms Variability Analysis]]
   * [[SPLevo Dashboard]]
+  * [[VPM Explorer]]
+
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
