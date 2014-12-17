@@ -2,12 +2,17 @@
   * [[Quick Start Guide]]
   * [[Installation]]
   * [[Variability Design]]
+    * [[VPM Explorer]]
+    * [[Feature Outline]]
+    * [[Variability Analysis Wizard]]
+    * [[Variability Properties View]]
+    * [[Refinement Browser]]
+
   * [[Variability Analysis]]
     * [[Code Location|Code Location Variability Analysis]]
     * [[Program Dependencies|Program Dependencies Variability Analysis]]
     * [[Shared Terms|Shared Terms Variability Analysis]]
   * [[SPLevo Dashboard]]
-  * [[VPM Explorer]]
 
 
 * **[[Developer Guide]]**
