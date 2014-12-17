@@ -1,3 +1,3 @@
-The Variability Properties View
+The Variability Properties View can be used to investigate and adapt how a specific variation point will be consolidated into the product-line. Such consolidation requires the combination of the source code for the different variants of the variation point in a way that both variants can coexists in the source code of the product-line and to add a variation pattern that allows for switching between the variants when a concrete product instance is configured.
 
 <a href="media/images/user/splevo-vp-properties.png"><img src="media/images/user/splevo-vp-properties.png" width="300" alt="Variability Properties View"></a>
