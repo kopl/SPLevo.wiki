@@ -10,9 +10,9 @@ Next, the SPLevo tooling allows to iteratively design the variability. To do thi
 
 The SPLevo Variability Design Editor provides different views and tools to handle this:
 * A [[VPM Explorer]]
-* A [[Feature Outline]]
 * A [[Variability Analysis Wizard]]
-* A [[Variability Properties View]]
 * A [[Refinement Browser]]
+* A [[Feature Outline]]
+* A [[Variability Properties View]]
 
 The links above provide further details about the individual editor components as well as their usage.
