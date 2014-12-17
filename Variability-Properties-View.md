@@ -9,6 +9,7 @@ The Variability Properties View allows to define
 * the variability type, i.e., whether specific variants exclude each other or whether they can be active in the same product instance,
 * the extensibility, i.e., whether the consolidated variation point should allow for extension with yet unknown variants, and
 * the concrete variability pattern, i.e., the code that is used for implementing the variability switch
+
 for (groups of) variation points.
 
 
