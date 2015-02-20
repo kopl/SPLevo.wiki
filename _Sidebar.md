@@ -20,8 +20,11 @@
   * [[Recommended Tools|Recommended Development Tools ]]
   * [[Coding Conventions]]
   * [[Architecture]]
-  * [[Technology Cartridges]]
-    * [[JaMoPP Cartridge (Java)|JaMoPP Cartridge]]
+    * [[Infrastructure Components]]
+    * [[Components for Product-Consolidation]]
+    * [[Components for Product-Line Maintenance]]
+    * [[Technology Cartridges]]
+      * [[JaMoPP Cartridge (Java)|JaMoPP Cartridge]]
   * [[Variation Point Model]]
   * UI
     * [[Icon Handling]]
