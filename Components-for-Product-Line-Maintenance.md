@@ -47,9 +47,18 @@ The implementation of Product-line Export Components for the [FeatureMapper](htt
 The FeatureMapper UI Component encapsulates all user interactions for SPL management with the KoPL tool chain using the FeatureMapper. 
 The UI component does not contain any logic or functionality for managing SPLs itself. Instead it uses services of components for maintaining product-lines as extension of the consolidation process.
 
+**Implementation**
+
+The implementation of the FeatureMapper UI Components is part of the [FeatureMapper](http://featuremapper.org/) SPLM tool and can be installed from: [FeatureMapper Update Site](http://featuremapper.org/update).
+
+
 #### Variability Design Component
 The Variability Design Component provides functionality for inspecting and maintaining the variability design of a SPL in terms of feature models.
 The component provides facilities for design decision and user interaction. Thus, there is no explicit input or output data.
+
+**Implementation**
+
+The implementation of the FeatureMapper Variability Design Components is part of the [FeatureMapper](http://featuremapper.org/) SPLM tool and can be installed from: [FeatureMapper Update Site](http://featuremapper.org/update).
 
 #### Variability Mapping Component
 The Variability Mapping Component provides functionality for inspecting and maintaining the mapping of variability to software artifacts. It provides an extension point to handle technology-specific software artifacts as target of the variability mapping.
@@ -57,11 +66,19 @@ The Variability Mapping Component provides functionality for inspecting and main
 **Extension:**
 Extensible with technology-specific software artifacts to be used as mapping target
 
+**Implementation**
+
+The implementation of the FeatureMapper Variability Mapping Components is part of the [FeatureMapper](http://featuremapper.org/) SPLM tool and can be installed from: [FeatureMapper Update Site](http://featuremapper.org/update).
+
 #### Variability Implementation Component
 The Variability Implementation Component provides functionality for inspecting and maintaining the implementation of product-line variability in technology-specific software artifacts.
 
 **Extension:**
 Extensible with technology-specific software artifacts to be used for variability implementation
+
+**Implementation**
+
+The implementation of the FeatureMapper Variability Implementation Components is part of the [FeatureMapper](http://featuremapper.org/) SPLM tool and can be installed from: [FeatureMapper Update Site](http://featuremapper.org/update).
 
 #### Variant Design Component
 The Variant Design Component allows for specifying concrete product variants from the product line and for a deriving the corresponding variant implementation.
@@ -69,4 +86,7 @@ The Variant Design Component allows for specifying concrete product variants fro
 **Extension:**
 Extensible with technology-specific software artifacts to be orchestrated for variant implementation
 
+**Implementation**
+
+The implementation of the FeatureMapper Variability Design Components is part of the [FeatureMapper](http://featuremapper.org/) SPLM tool and can be installed from: [FeatureMapper Update Site](http://featuremapper.org/update).
 
