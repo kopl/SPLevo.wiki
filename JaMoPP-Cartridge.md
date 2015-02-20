@@ -45,20 +45,56 @@ VariationPointModel vpm = VPMUtil.loadVariationPointModel(vpmFile, resourceSet);
 #### JaMoPP Extractor Component
 The JaMoPP Extractor Component contributes an extension to extract EMF-based JaMoPP models from Java code.
 
+**Implementation**
+
+The implementation of the JaMoPP Extractor Component is part of the JaMoPP technology cartridge. The implementation can be found at: [JaMoPP Technology Cartridge](https://github.com/kopl/SPLevo/tree/master/JaMoPPCartridge)
+
 #### JaMoPP Merge Decider Component
 The JaMoPP Merge Decider Component contributes an extension to identify variation points in Ja-MoPP Java models, which can be merged with each other.
+
+
+**Implementation**
+
+The implementation of the JaMoPP Merge Decider Component is part of the JaMoPP technology cartridge. The implementation can be found at: [JaMoPP Technology Cartridge](https://github.com/kopl/SPLevo/tree/master/JaMoPPCartridge)
+
 
 #### JaMoPP Dependency Analyzer Component
 The JaMoPP Dependency Analyzer Component contributes an extension to determine dependencies in JaMoPP Java models.
 
+
+**Implementation**
+
+The implementation of theJaMoPP Dependency Analyzer Component is part of the JaMoPP technology cartridge. The implementation can be found at: [JaMoPP Technology Cartridge](https://github.com/kopl/SPLevo/tree/master/JaMoPPCartridge)
+
+
 #### JaMoPP Semantic Content Provider Component
 The JaMoPP Semantics Content Provider Component contributes an extension to extract terms from software elements to be processed by the technology independent semantic analyzer.
+
+
+**Implementation**
+
+The implementation of the JaMoPP Semantic Content Provider Component is part of the JaMoPP technology cartridge. The implementation can be found at: [JaMoPP Technology Cartridge](https://github.com/kopl/SPLevo/tree/master/JaMoPPCartridge)
+
 
 #### JaMoPP Refactoring Component
 The JaMoPP Refactoring Component contributes extensions to refactor JaMoPP Java models for introducing variability mechanisms during product-line consolidation.
 
+
+**Implementation**
+
+The implementation of the JaMoPP Refactoring Component is part of the JaMoPP technology cartridge. The implementation can be found at: [JaMoPP Technology Cartridge](https://github.com/kopl/SPLevo/tree/master/JaMoPPCartridge)
+
+
 #### JaMoPP Java Model Component
-The JaMoPP Java Model Component contributes an EMF-based model for representing Java pro-grams. Using wrappers it is integrated into the VPM for generically representing Java software artifacts.
+The JaMoPP Java Model Component contributes an EMF-based model for representing Java programs. Using wrappers it is integrated into the VPM for generically representing Java software artifacts.
+
+
+**Implementation**
+
+The implementation of the JaMoPP Model Component is part of the JaMoPP tool. The implementation can be installed from: [JaMoPP Update Site](http://jamopp.org/update_trunk)
+
 
 #### JaMoPP Java Editor Component
 The JaMoPP Java Editor component contributes an editor for displaying and highlighting Java pro-grams with respect to variability mapping and implementation.
+
+The implementation of the JaMoPP Java Editor Components is part of the JaMoPP tool. The implementation can be installed from: [JaMoPP Update Site](http://jamopp.org/update_trunk)
