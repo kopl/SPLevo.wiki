@@ -95,6 +95,6 @@ The implementation of the JaMoPP Model Component is part of the JaMoPP tool. The
 
 
 #### JaMoPP Java Editor Component
-The JaMoPP Java Editor component contributes an editor for displaying and highlighting Java pro-grams with respect to variability mapping and implementation.
+The JaMoPP Java Editor component contributes an editor for displaying and highlighting Java programs with respect to variability mapping and implementation.
 
 The implementation of the JaMoPP Java Editor Components is part of the JaMoPP tool. The implementation can be installed from: [JaMoPP Update Site](http://jamopp.org/update_trunk)
