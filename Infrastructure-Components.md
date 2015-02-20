@@ -6,6 +6,7 @@ The Releng Component contains artifacts to automate the release process of the K
 * Developer Documentation
 
 **Implementation**
+
 The implementation of all Releng Components can be found at: [Releng Components](https://github.com/kopl/SPLevo/tree/master/Releng). It consists of the following components:
 * [org.splevo.docs](https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.docs) - SPLEvo Developer Documentation
 * [org.splevo.releng.buckminster](https://github.com/kopl/SPLevo/tree/master/Releng/org.splevo.releng.buckminster) - SPLEvo Build Automation
@@ -17,4 +18,5 @@ The Externals Component wraps all 3rd Party libraries that are used in implement
 
 
 **Implementation**
+
 The implementation of all External Components can be found at: [External Components](https://github.com/kopl/SPLevo/tree/master/External)
