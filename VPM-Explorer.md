@@ -4,3 +4,5 @@ After two product copies were analyzed for differences the corresponding [[varia
 <a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer.png" width="300"></a>
 
 The VPM lists all resources that differ between the product copies. For each difference in the respective resources a variation point is shown. For each variation point the variants are listed, that represent a specific implementation of the variation point for the respective product copy.
+
+The link button activates the synchronization with the [[Feature Outline]]: After the selected element in the [[Feature Outline]] changed, the corresponding element will be expanded in the VPM Explorer.
