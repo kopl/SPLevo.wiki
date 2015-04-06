@@ -6,3 +6,4 @@ The term feature is aligned with common terminology in product-line engineering 
 
 In SPLevo features are the final result of refining the initial variation point model to a version were all variation points are merged and grouped in a way that they contribute self-contained, fully-functional feature realizations. 
 
+The link button activates the synchronization with the [[VPM Explorer]]: After the selected element in the [[VPM Explorer]] changed, the corresponding element will be expanded in the Feature Outline.
