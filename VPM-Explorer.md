@@ -7,4 +7,6 @@ The VPM lists all resources that differ between the product copies. For each dif
 
 The name and a description for the variation points can be set via the context menu. The description is shown by hovering over the item.
 
+The undo button provides a drop down list containing all versions of the variation point model. By selecting a specific version, all later versions are deleted and the project is reverted to the selected version. This action has to be confirmed by the user.
+
 The link button activates the synchronization with the [[Feature Outline]]: After the selected element in the [[Feature Outline]] changed, the corresponding element will be expanded in the VPM Explorer.
