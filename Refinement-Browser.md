@@ -5,7 +5,7 @@ The VPM Refinement Browser shows the merges and groupings of the variants and va
 
 You can investigate each refinement by clicking on it. Then in the right part of the Refinement Browser, detailed information about the refinement is presented. In the center area, you can see a tree with variation points that will be merged or grouped with the selected refinement. To see the related code in the original resources, you can click on a variation point or a variant. The description of variation points, which might has been set in the [[VPM Explorer]] or the [[Feature Outline]] is shown by hovering over the item.
 
-The Refinement Browser also shows a graph for the variation points and their relationships. This graph can be used to identify central variation points and relationship clusters. Here, a double click on a variation point node opens the according code locations.
+The Refinement Browser also shows a graph for the variation points and their relationships. This graph can be used to identify central variation points and relationship clusters. Here, a double click on a variation point node opens the according code locations. The graph is enabled by default but can be switched off by using the graph button in the upper right corner.
 
 The name of the shown refinements can be adjusted by using the context menu in the left and center part of the Refinement Browser. After applying the refinements, the resulting groups and variation points are named as defined.
 
