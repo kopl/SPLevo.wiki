@@ -7,6 +7,6 @@ You can investigate each refinement by clicking on it. Then in the right part of
 
 The Refinement Browser also shows a graph for the variation points and their relationships. This graph can be used to identify central variation points and relationship clusters. Here, a double click on a variation point node opens the according code locations. The graph is enabled by default but can be switched off by using the graph button in the upper right corner.
 
-The name of the shown refinements can be adjusted by using the context menu in the left and center part of the Refinement Browser. After applying the refinements, the resulting groups and variation points are named as defined.
+By using the context menu of an entry in the middle part, you can view the source locations in the usual source code editors or in a [[Unified Diff]] view. The name of the shown refinements can be adjusted by using the context menu in the left and center part of the Refinement Browser. After applying the refinements, the resulting groups and variation points are named as defined.
 
 After investigating the refinements, you can accept them from the "play" icon in the top right corner of the Refinement Browser. The regular play icon applies all shown refinements. The play icon with the checkmark applies  only refinements selected in the most left part. Next, the refined Variation Point Model will be shown in the [[VPM Explorer]].
