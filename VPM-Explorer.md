@@ -1,5 +1,8 @@
 The VPM Explorer allows to investigate all found variation points for a consolidation project.
 
+Initially, the VPM Explorer is empty. It is filled as soon as a [[variation point model]] (VPM) is loaded either via the VPM loading button in the SPLevo Dashboard or by refining an existing VPM. Additionally it is possible to select a VPM to be loaded directly in the VPM Explorer. You can select the latest VPMs of all open consolidation projects in your workspace (as shown in the figure below).<br>
+<a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer-empty.png" width="300"></a>
+
 After two product copies were analyzed for differences the corresponding [[variation point model]] (VPM) will be shown in the VP Explorer.<br>
 <a href="media/images/user/splevo-vpexplorer.png"><img src="media/images/user/splevo-vpexplorer.png" width="300"></a>
 
