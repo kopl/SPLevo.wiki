@@ -12,4 +12,4 @@ By using the context menu of an entry, you can view the source locations in the 
 
 The undo button provides a drop down list containing all versions of the variation point model. By selecting a specific version, all later versions are deleted and the project is reverted to the selected version. This action has to be confirmed by the user.
 
-The link button activates the synchronization with the [[Feature Outline]]: After the selected element in the [[Feature Outline]] changed, the corresponding element will be expanded in the VPM Explorer.
+The link button activates the synchronization with other views and editors such as the [[Feature Outline]] or the [[Refinement Browser]]: After the selected element in another view changed, the corresponding element will be expanded in the VPM Explorer.

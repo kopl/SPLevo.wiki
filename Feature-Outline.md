@@ -8,4 +8,4 @@ In SPLevo features are the final result of refining the initial variation point 
 
 The variation points and their groups can be renamed via the context menu. It is also possible to set a description for them, which is shown by hovering over the item.
 
-The link button activates the synchronization with the [[VPM Explorer]]: After the selected element in the [[VPM Explorer]] changed, the corresponding element will be expanded in the Feature Outline.
+The link button activates the synchronization with other views and editors such as the [[VPM Explorer]] or the [[Refinement Browser]]: After the selected element in another view changed, the corresponding element will be expanded in the Feature Outline.
