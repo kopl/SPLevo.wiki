@@ -14,7 +14,8 @@ To start developing for SPLevo, just follow these steps:
 **1. Install Eclipse Kepler Modelling SR2**  
 http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2  
 and ensure your workspace is configured with UTF-8 and Unix Line ends  
-<a href="media/images/development/eclipse-workspace-settings.png"><img src="media/images/development/eclipse-workspace-settings.png" width="200" alt="Eclipse Workspace Configuration"></a>
+<a href="media/images/development/eclipse-workspace-settings.png"><img src="media/images/development/eclipse-workspace-settings.png" width="200" alt="Eclipse Workspace Configuration"></a>  
+Please note: Java 8 is not supported at the moment, so please use Java 7 or lower.
 
 **2. Install Dependencies in Eclipse**  
 Import the provided p2f file to trigger automatic installation of the required dependencies:
@@ -27,7 +28,7 @@ Import Team ProjectSet from into your Eclipse Workspace:
 (_In Eclipse: Right Click -> Import -> Team -> Team Project Set_)
 
 **4. Adjust Workspace Settings**  
-Make sure that your workspace's JDK compliance level is set to at least 1.6:
+Make sure that your workspace's JDK compliance level is set to at least 1.6:   
 Windows -> Preferences -> Java -> Compiler -> Compiler compliance level
 
 **What's next?**
