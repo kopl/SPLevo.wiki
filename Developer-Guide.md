@@ -26,6 +26,10 @@ Import Team ProjectSet from into your Eclipse Workspace:
 [Eclipse Team Project Set](https://raw.githubusercontent.com/kopl/SPLevo/master/splevo-eclipse-team-project-set.psf)  
 (_In Eclipse: Right Click -> Import -> Team -> Team Project Set_)
 
+**4. Adjust Workspace Settings**
+Make sure that your workspace's JDK compliance level is set to at least 1.6:
+Windows -> Preferences -> Java -> Compiler -> Compiler compliance level
+
 **What's next?**
 
 * Be sure you to make yourself familar with out [[Coding Conventions]]
