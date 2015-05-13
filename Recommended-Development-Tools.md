@@ -1,5 +1,10 @@
 Recommendable tools not essential for SPLevo development but can make your live a lot easier..
 
+### Git Hooks ###
+Hooks are small scripts that are called while performing operations in git, such as commits. The hooks intercept the process and can modify or verify it. For instance, a hook can enforce a certain format of the commit message by aborting the commit.
+
+The hooks cannot be copied to local repositories automatically, so you have to copy them by hand. So, please copy all files from the `.githooks` folder in the repository root into `.git/hooks` manually. If your operating system supports symlinks, you can use that also.
+
 ### Tools without many words to say ...
 * EclEmma: Test Coverage Analysis  
 http://update.eclemma.org/
