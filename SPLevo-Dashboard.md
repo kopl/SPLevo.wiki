@@ -5,3 +5,18 @@ On the SPLevo Dashboard, click on the button "Project Selection", or on the tab 
 <a href="media/images/user/project-selection.png"><img src="media/images/user/project-selection.png" width="300"></a>
 
 Note: The drag and drop is only available using the Project Explorer as shown in the screenshot.
+
+## Configure the SPL Consolidation Process
+You can configure various parameters that have an influence on the software product line consolidation process. This configuration is typically not specific for the project but for the whole company. Therefore, it is called a profile. The SPLevo Dashboard provides a **SPL Profile** tab to define the profile. The configuration is separated into the following parts:
+
+
+<a href="media/images/user/dashboard-splprofile.png"><img src="media/images/user/dashboard-splprofile.png" ></a>
+
+### Quality Goals
+This part is still open for future work. In later project stages, you will be able to configure quality goals for the consolidation process. These goals have an influence on various decisions during the consolidation.
+
+### Variability Mechanisms
+Before the refactoring takes place, the available variability mechanisms have to be configured. By default, no mechanism is selected. You have to activate them manually by moving the mechanism from the left to the right side. Please consolidate the guidelines of your corporation in order to decide which mechanisms shall be activated. You can also prioritize the mechanisms via the buttons on the right side.
+
+After the configuration, the mechanisms are available during the [[Variability Refactoring]] and considered by the recommendation mechanisms.
+
