@@ -9,7 +9,11 @@ If you select OK, the auto-recommender tries to assign a variability mechanism t
 
 <a href="media/images/user/refactoring-recommender-success.png"><img src="media/images/user/refactoring-recommender-success.png" width="300"></a>
 
-If a variation point still has no assigned variability mechanism, an error will appear. You can find such variation points by using the corresponding filter in the [[Feature Outline]].
+If a variation point still has no assigned variability mechanism, an error will appear. You can find such variation points by using the corresponding filter in the [[Feature Outline]]. There are three possible strategies to handle this:
+
+1. Review/discuss your corporate guidelines to allow further mechanisms and re-run the recommender
+2. Manually enable mechanisms not defined in the SPL Profile
+3. Change the characteristics of the variation point
 
 ## Variability Refactoring Procedure
 The refactoring procedure affects the source code and the variation point model (VPM). The source code is processed by using the variability mechanisms assigned to the variatioin points. The variation point model is adjusted in a way that it references the new source code in the leading project.
