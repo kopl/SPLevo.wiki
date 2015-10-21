@@ -12,6 +12,8 @@
     * [[Code Location|Code Location Variability Analysis]]
     * [[Program Dependencies|Program Dependencies Variability Analysis]]
     * [[Shared Terms|Shared Terms Variability Analysis]]
+  * [[Variability Refactoring]]
+    * [[Variability Mechanism]]
   * [[SPLevo Dashboard]]
   * [[Unified Diff]]
 
