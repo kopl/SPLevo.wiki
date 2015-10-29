@@ -1,7 +1,7 @@
 The SPLevo Dashboard provides you access to configurations such as the projects to consolidate, parameters of the difference analysis and your preferences for the resulting software productline.
 
-The Dashboard shows you your project progress by showing you all Variation Point Models and also lets you create a snapshot of your projects state.
-//dashboard img
+The Dashboard shows you your project progress by showing you all Variation Point Models and also lets you create a snapshot of your projects state.<br>
+<a href="media/images/user/Splevo-Dashboard_new.png"><img src="media/images/user/Splevo-Dashboard_new.png" width="300"></a>
 If you want to set your project to an earlier state, just click on the "Revert to this version" Button of the VPM Version you wish to restore.
 
 Note: If you return to an earlier state all following VPM Version will be lost.
