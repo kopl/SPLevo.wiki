@@ -11,3 +11,5 @@ The variation points and their groups can be renamed via the context menu. It is
 The link button activates the synchronization with other views and editors such as the [[VPM Explorer]] or the [[Refinement Browser]]: After the selected element in another view changed, the corresponding element will be expanded in the Feature Outline.
 
 The filter button enables the filter for variation points without assigned variability mechanism. This is useful if the [[auto-recommender|Variability Refactoring]] was unable to assign a mechanism to every variation point.
+
+The variant button presents the variants available for each of the features.
