@@ -17,7 +17,7 @@ A wizard will ask your to provide a name for your consolidation project and lets
 Provide a reasonable name, select the projects you want to consolidate, provide names for the variants, and click finish or next. <br>
 If you click next you will get all packages of your selected projects and can select which package should be ignored. If you click next again instead of finish you'll come to the Package Mapping Page. On this page you can map differing sets of packages to each other. <br>
 <a href="media/images/user/consolidation-ignore.png"><img src="media/images/user/consolidation-ignore.png" width="300" alt="New consolidation project name"></a>
-<a href="media/images/user/consolidation-map.png"><img src="media/images/user/consolidation-map.png" width="300" alt="New consolidation project name"></a><br>
+<a href="media/images/user/consolidation-mapping.png"><img src="media/images/user/consolidation-mapping.png" width="300" alt="New consolidation project name"></a><br>
 After you are done click finish.
 
 You will be presented with the [[SPLevo Dashboard]] to control your consolidation:<br>
