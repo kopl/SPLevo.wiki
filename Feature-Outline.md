@@ -12,4 +12,5 @@ The link button activates the synchronization with other views and editors such 
 
 The filter button enables the filter for variation points without assigned variability mechanism. This is useful if the [[auto-recommender|Variability Refactoring]] was unable to assign a mechanism to every variation point.
 
-The variant button presents the variants available for each of the features.
+The variant button presents the variants available for each of the features. <br>
+<a href="media/images/user/featureoutline-variants.png"><img src="media/images/user/featureoutline-variants.png"  alt="Feature Outline Variants"></a>
