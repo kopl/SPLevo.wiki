@@ -8,7 +8,7 @@ Note: If you return to an earlier state all following VPM Version will be lost.
 
 ## Consolidation Actions
 The SPLevo Dashboard provides you four actions for your consolidation.<br>
-<a href="media/images/user/Splevo-Dashboard_new.png"><img src="media/images/user/splevo-dashboard_actions.png" width="300"></a><br>
+<a href="media/images/user/splevo-dashboard-actions.png"><img src="media/images/user/splevo-dashboard-actions.png" width="300"></a><br>
 **Init VPM:** By starting this action your product copies will be analyzed for differences between them and a [variation point model](https://github.com/kopl/SPLevo/wiki/Variation-Point-Model) (VPM) will be opened.<br>
 **Refine VPM:** This Action analyzes the identified variation points (differences) for any relationships between them. <br>
 **Refactor Copies:** The [variability refactoring](https://github.com/kopl/SPLevo/wiki/Variability-Refactoring) is the process of integrating the changes identified by variation points into the leading projects. <br>
