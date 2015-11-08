@@ -17,6 +17,9 @@
   * [[SPLevo Dashboard]]
   * [[Unified Diff]]
 
+* **Demonstrations**
+  * [[Consolidation Screencast]]
+
 
 * **[[Developer Guide]]**
   * [[Getting Started|Developer Guide#getting-started]]
