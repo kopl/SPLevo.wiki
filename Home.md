@@ -1,6 +1,7 @@
 **Welcome to the SPLevo wiki!**  
 Most important pages to start right away:
 * [Quick Start Guide](Quick Start Guide)
+* [Consolidation Screencast](Consolidation Screencast)
 * [Developer Guide](Developer Guide)
 
 **Getting Help**  
