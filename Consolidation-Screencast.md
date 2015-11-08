@@ -6,4 +6,4 @@ You can replicate the consolidation process shown in the screencast by using
 * the [CalculatorExtendedExample](https://github.com/kopl/CalculatorExtendedExample)
 
 ## Video
-coming soon...
+[![Calculator Extended Consolidation Show Case](http://img.youtube.com/vi/FQFri-K_wsU/0.jpg)](http://www.youtube.com/watch?v=FQFri-K_wsU "Calculator Extended Consolidation Show Case")
